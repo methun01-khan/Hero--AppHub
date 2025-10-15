@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "image": "",
+    "title": "Forest: Focus For Productivity",
+    "companyName": "productive.io",
+    "description": "A focus timer using Pomodoro technique to boost productivity.",
+    "size": 258,
+    "reviews": 54000,
+    "ratingAvg": 4.9,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 9000 },
+      { "name": "5 star", "count": 42000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "",
+    "title": "SmPlan:ToDo List With Reminder",
+    "companyName": "productive.io",
+    "description": "A minimal todo list app with reminders and priorities.",
+    "size": 291,
+    "reviews": 54000,
+    "ratingAvg": 4.8,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 42000 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "",
+    "title": "FLIP - Focus Timer For Study",
+    "companyName": "productive.io",
+    "description": "A study-focused timer with statistics and streaks.",
+    "size": 200,
+    "reviews": 32000,
+    "ratingAvg": 4.7,
+    "downloads": 6500000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 22800 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "",
+    "title": "Pomocat - Cute Pomodoro Timer",
+    "companyName": "productive.io",
+    "description": "Cute pomodoro app with relaxing sounds and themes.",
+    "size": 150,
+    "reviews": 21000,
+    "ratingAvg": 4.6,
+    "downloads": 5200000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 12500 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "",
+    "title": "Time Planner: Schedule & Tasks",
+    "companyName": "productive.io",
+    "description": "A robust planner to manage tasks and time blocks.",
+    "size": 320,
+    "reviews": 18000,
+    "ratingAvg": 4.5,
+    "downloads": 4100000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 5400 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "",
+    "title": "Morning Habits - Daily Routine",
+    "companyName": "productive.io",
+    "description": "Build healthy morning routines and track progress.",
+    "size": 120,
+    "reviews": 14000,
+    "ratingAvg": 4.4,
+    "downloads": 3900000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 8748 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "",
+    "title": "Focus Plant: Pomodoro Forest",
+    "companyName": "productive.io",
+    "description": "Grow virtual plants while you focus.",
+    "size": 210,
+    "reviews": 11000,
+    "ratingAvg": 4.3,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "",
+    "title": "Alarmy - Alarm Clock & Sleep",
+    "companyName": "productive.io",
+    "description": "Smart alarm with gentle wake and sleep tracking.",
+    "size": 98,
+    "reviews": 9000,
+    "ratingAvg": 4.2,
+    "downloads": 2900000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 4900 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "",
+    "title": "Habitica-lite",
+    "companyName": "productive.io",
+    "description": "Gamified habit tracker to motivate daily tasks.",
+    "size": 175,
+    "reviews": 7000,
+    "ratingAvg": 4.1,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 3700 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "",
+    "title": "Focus Sounds",
+    "companyName": "productive.io",
+    "description": "Ambient sounds and binaural beats for focus.",
+    "size": 60,
+    "reviews": 3200,
+    "ratingAvg": 4.0,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 1250 }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "",
+    "title": "Focus Timer Pro",
+    "companyName": "productive.io",
+    "description": "Advanced focus sessions, reports and cross-device sync.",
+    "size": 490,
+    "reviews": 2100,
+    "ratingAvg": 3.9,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "",
+    "title": "Minimal Notes",
+    "companyName": "productive.io",
+    "description": "A lightweight note taking app with markdown support.",
+    "size": 44,
+    "reviews": 1100,
+    "ratingAvg": 4.6,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 640 }
+    ]
+  }
+]
